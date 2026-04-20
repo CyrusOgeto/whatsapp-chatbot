@@ -1,0 +1,10 @@
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+db.sqlite3 
+wozzap/ 
+.env 
+credentials.txt 
+*.log 
+local_settings.py 
